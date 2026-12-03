@@ -70,7 +70,7 @@ plt.grid(True)
 plt.savefig(charts / "04_study_score.png")
 plt.close()
 
-#5
+#5 задание
 fig, axes = plt.subplots(1, 2, figsize=(12, 4))
 plt.savefig(charts / "05_two_panels.png")
 plt.close()
